@@ -2475,27 +2475,24 @@
     "function": "super_boots"
   },
   "Rogueport Sewers Thousand-Year Door: Shine Sprite": {
-    "or": [
+    "and": [
       {
-        "and": [
-          {
-            "function": "ttyd"
-          },
-          {
-            "has": "Paper Mode"
-          },
-          {
-            "has": "Plane Mode"
-          }
-        ]
+        "has": "Paper Mode"
       },
       {
-        "and": [
+        "or": [
           {
-            "function": "pit"
+            "and": [
+              {
+                "has": "Plane Mode"
+              },
+              {
+                "function": "ttyd"
+              }
+            ]
           },
           {
-            "has": "Paper Mode"
+            "function": "pit_westside_ground"
           }
         ]
       }
