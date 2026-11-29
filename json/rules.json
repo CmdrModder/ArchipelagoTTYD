@@ -2481,19 +2481,12 @@
       },
       {
         "or": [
-          {
-            "and": [
-              {
-                "has": "Plane Mode"
-              },
-              {
-                "function": "ttyd"
-              }
-            ]
-          },
-          {
-            "function": "pit_westside_ground"
-          }
+            { 
+              "has": "Plane Mode" 
+            },
+            { 
+              "function": "pit_westside_ground" 
+            }
         ]
       }
     ]
